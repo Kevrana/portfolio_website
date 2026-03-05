@@ -1,2 +1,2 @@
 # portfolio_website
-Portfolio website to showcase projects, provide background, and more.
+Portfolio website to share my work experience, projects, background, and so on.
